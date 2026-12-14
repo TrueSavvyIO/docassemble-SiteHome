@@ -1,0 +1,13 @@
+# Site homepage. Avoid greeting language anywhere in this file (see README).
+---
+metadata:
+  title: Home
+  short title: Home
+---
+mandatory: True
+question: |
+  About this site
+subquestion: |
+  This website is a joint venture of
+  [Community Legal Services](https://www.legalaccessforall.org/) and the
+  [Legal Aid Society of the Orange County Bar Association, Inc.](https://www.legalaidocba.org/)

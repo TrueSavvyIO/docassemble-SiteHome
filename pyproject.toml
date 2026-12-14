@@ -1,0 +1,26 @@
+[build-system]
+requires = [
+    "setuptools>=80.9.0",
+]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "docassemble.SiteHome"
+version = "1.0.0"
+description = "Site homepage for the joint venture of Community Legal Services and the Legal Aid Society of the Orange County Bar Association, Inc."
+readme = "README.md"
+authors = [
+    { name = "Jenny Haggard", email = "sayhello@floridajustice4alltoolkit.com" },
+]
+dependencies = []
+license-files = [
+    "LICENSE",
+]
+
+[project.urls]
+Homepage = "https://github.com/TrueSavvyIO/docassemble-SiteHome"
+
+[tool.setuptools.packages.find]
+where = [
+    ".",
+]
